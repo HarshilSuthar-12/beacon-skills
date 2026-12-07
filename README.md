@@ -17,6 +17,14 @@ and pinning `ref` to a tag.
 
 Together these cover a little over half of all resolved tickets.
 
+| skill | covers |
+|---|---|
+| `email-report-template` | how a status report or run summary is formatted as HTML email |
+
+`email-report-template` is not a procedure skill and carries no queue share.
+It defines the single email layout, its five status colour variants, light and
+dark rendering, and the mail-client constraints behind each rule.
+
 ## What is deliberately not here
 
 This repository is public. It contains **no** ticket keys, personal names,
